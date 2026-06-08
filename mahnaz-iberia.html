@@ -1,0 +1,2470 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ماهناز ایبریا | محصولات اروپایی اصل</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #C9A84C;
+    --gold-light: #E8C97A;
+    --gold-dark: #A07830;
+    --black: #0A0A0A;
+    --dark: #111111;
+    --dark2: #1A1A1A;
+    --dark3: #222222;
+    --white: #FAFAF8;
+    --gray: #888888;
+    --gray-light: #CCCCCC;
+    --cream: #F5F0E8;
+    --font: 'Vazirmatn', sans-serif;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--font);
+    background: var(--black);
+    color: var(--white);
+    direction: rtl;
+    overflow-x: hidden;
+  }
+
+  /* SCROLLBAR */
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: var(--dark); }
+  ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 2px; }
+
+  /* NAV */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+    padding: 20px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(10,10,10,0.92);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(201,168,76,0.15);
+    transition: all 0.3s ease;
+  }
+
+  .nav-logo {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--gold);
+    letter-spacing: 1px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .nav-logo span {
+    color: var(--white);
+    font-weight: 300;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 36px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: var(--gray-light);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 400;
+    transition: color 0.3s;
+    position: relative;
+  }
+
+  .nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    right: 0;
+    width: 0;
+    height: 1px;
+    background: var(--gold);
+    transition: width 0.3s;
+  }
+
+  .nav-links a:hover { color: var(--gold); }
+  .nav-links a:hover::after { width: 100%; }
+
+  .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .nav-cart {
+    background: var(--gold);
+    color: var(--black);
+    border: none;
+    padding: 10px 24px;
+    font-family: var(--font);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 2px;
+    transition: all 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .nav-cart:hover { background: var(--gold-light); transform: translateY(-1px); }
+
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: 5px;
+  }
+
+  .hamburger span {
+    width: 24px;
+    height: 2px;
+    background: var(--gold);
+    transition: all 0.3s;
+  }
+
+  /* HERO */
+  #home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    padding: 120px 60px 60px;
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 80% 60% at 20% 50%, rgba(201,168,76,0.08) 0%, transparent 60%),
+      radial-gradient(ellipse 50% 80% at 80% 20%, rgba(201,168,76,0.05) 0%, transparent 50%),
+      var(--black);
+  }
+
+  .hero-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(201,168,76,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(201,168,76,0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+    mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 620px;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(201,168,76,0.1);
+    border: 1px solid rgba(201,168,76,0.3);
+    color: var(--gold);
+    padding: 6px 16px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+    border-radius: 2px;
+    animation: fadeInDown 0.8s ease;
+  }
+
+  .hero-title {
+    font-size: clamp(42px, 5vw, 72px);
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 24px;
+    animation: fadeInUp 0.8s ease 0.2s both;
+  }
+
+  .hero-title .accent { color: var(--gold); }
+
+  .hero-subtitle {
+    font-size: 17px;
+    font-weight: 300;
+    color: var(--gray);
+    line-height: 1.8;
+    margin-bottom: 44px;
+    animation: fadeInUp 0.8s ease 0.4s both;
+  }
+
+  .hero-cta {
+    display: flex;
+    gap: 16px;
+    animation: fadeInUp 0.8s ease 0.6s both;
+  }
+
+  .btn-primary {
+    background: var(--gold);
+    color: var(--black);
+    padding: 16px 40px;
+    font-family: var(--font);
+    font-size: 15px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    border-radius: 2px;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .btn-primary:hover {
+    background: var(--gold-light);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px rgba(201,168,76,0.3);
+  }
+
+  .btn-secondary {
+    background: transparent;
+    color: var(--white);
+    padding: 16px 40px;
+    font-family: var(--font);
+    font-size: 15px;
+    font-weight: 500;
+    border: 1px solid rgba(255,255,255,0.2);
+    cursor: pointer;
+    border-radius: 2px;
+    transition: all 0.3s;
+    text-decoration: none;
+  }
+
+  .btn-secondary:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+
+  .hero-stats {
+    position: absolute;
+    left: 60px;
+    bottom: 60px;
+    display: flex;
+    gap: 48px;
+    z-index: 2;
+    animation: fadeInUp 0.8s ease 0.8s both;
+  }
+
+  .stat-item { text-align: center; }
+  .stat-num {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--gold);
+    display: block;
+  }
+  .stat-label {
+    font-size: 12px;
+    color: var(--gray);
+    margin-top: 4px;
+  }
+
+  .hero-visual {
+    position: absolute;
+    left: 80px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 420px;
+    height: 420px;
+    z-index: 1;
+  }
+
+  .hero-circle {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 1px solid rgba(201,168,76,0.15);
+    position: absolute;
+    animation: rotate 20s linear infinite;
+  }
+
+  .hero-circle:nth-child(2) {
+    width: 75%;
+    height: 75%;
+    top: 12.5%;
+    left: 12.5%;
+    border-color: rgba(201,168,76,0.25);
+    animation-direction: reverse;
+    animation-duration: 15s;
+  }
+
+  .hero-circle:nth-child(3) {
+    width: 50%;
+    height: 50%;
+    top: 25%;
+    left: 25%;
+    border-color: rgba(201,168,76,0.4);
+    animation-duration: 10s;
+  }
+
+  .hero-dot {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background: var(--gold);
+    border-radius: 50%;
+    top: -4px;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 0 20px var(--gold);
+  }
+
+  /* MARQUEE */
+  .marquee-section {
+    background: var(--gold);
+    padding: 14px 0;
+    overflow: hidden;
+  }
+
+  .marquee-track {
+    display: flex;
+    gap: 0;
+    animation: marquee 20s linear infinite;
+    white-space: nowrap;
+  }
+
+  .marquee-item {
+    color: var(--black);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .marquee-item::before {
+    content: '✦';
+    font-size: 8px;
+  }
+
+  /* SECTIONS */
+  section {
+    padding: 100px 60px;
+  }
+
+  .section-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .section-label::before {
+    content: '';
+    width: 30px;
+    height: 1px;
+    background: var(--gold);
+  }
+
+  .section-title {
+    font-size: clamp(32px, 3.5vw, 52px);
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 16px;
+  }
+
+  .section-desc {
+    color: var(--gray);
+    font-size: 16px;
+    font-weight: 300;
+    max-width: 500px;
+    line-height: 1.8;
+  }
+
+  /* CATEGORIES */
+  #categories {
+    background: var(--dark);
+  }
+
+  .cats-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 56px;
+  }
+
+  .cats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2px;
+  }
+
+  .cat-card {
+    position: relative;
+    aspect-ratio: 3/4;
+    overflow: hidden;
+    cursor: pointer;
+    group: true;
+  }
+
+  .cat-card:first-child {
+    grid-row: span 2;
+    aspect-ratio: auto;
+  }
+
+  .cat-bg {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 72px;
+    transition: transform 0.6s ease;
+    position: relative;
+  }
+
+  .cat-card:nth-child(1) .cat-bg { background: linear-gradient(135deg, #1a1a2e, #16213e); }
+  .cat-card:nth-child(2) .cat-bg { background: linear-gradient(135deg, #1a2e1a, #162116); }
+  .cat-card:nth-child(3) .cat-bg { background: linear-gradient(135deg, #2e1a1a, #211616); }
+  .cat-card:nth-child(4) .cat-bg { background: linear-gradient(135deg, #2e2a1a, #211e16); }
+  .cat-card:nth-child(5) .cat-bg { background: linear-gradient(135deg, #1a1a2e, #111); }
+  .cat-card:nth-child(6) .cat-bg { background: linear-gradient(135deg, #2e1a2e, #211621); }
+  .cat-card:nth-child(7) .cat-bg { background: linear-gradient(135deg, #1a2e2e, #162121); }
+
+  .cat-card:hover .cat-bg { transform: scale(1.05); }
+
+  .cat-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, transparent 60%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 28px;
+    transition: background 0.3s;
+  }
+
+  .cat-card:hover .cat-overlay {
+    background: linear-gradient(to top, rgba(0,0,0,0.92) 0%, rgba(201,168,76,0.05) 100%);
+  }
+
+  .cat-name {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .cat-count {
+    font-size: 12px;
+    color: var(--gold);
+    font-weight: 500;
+  }
+
+  .cat-arrow {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 36px;
+    height: 36px;
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transform: translateY(-8px);
+    transition: all 0.3s;
+    font-size: 14px;
+  }
+
+  .cat-card:hover .cat-arrow {
+    opacity: 1;
+    transform: translateY(0);
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+
+  /* PRODUCTS */
+  #products { background: var(--black); }
+
+  .products-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 56px;
+  }
+
+  .filter-tabs {
+    display: flex;
+    gap: 4px;
+    background: var(--dark2);
+    padding: 4px;
+    border-radius: 4px;
+  }
+
+  .filter-tab {
+    padding: 8px 20px;
+    font-family: var(--font);
+    font-size: 13px;
+    font-weight: 500;
+    border: none;
+    background: transparent;
+    color: var(--gray);
+    cursor: pointer;
+    border-radius: 2px;
+    transition: all 0.3s;
+  }
+
+  .filter-tab.active {
+    background: var(--gold);
+    color: var(--black);
+    font-weight: 700;
+  }
+
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+  }
+
+  .product-card {
+    background: var(--dark2);
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 4px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    cursor: pointer;
+    position: relative;
+  }
+
+  .product-card:hover {
+    border-color: rgba(201,168,76,0.3);
+    transform: translateY(-6px);
+    box-shadow: 0 24px 60px rgba(0,0,0,0.5);
+  }
+
+  .product-badge {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background: var(--gold);
+    color: var(--black);
+    font-size: 10px;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 2px;
+    letter-spacing: 1px;
+    z-index: 2;
+  }
+
+  .product-badge.new { background: #2ECC71; }
+  .product-badge.sale { background: #E74C3C; color: white; }
+
+  .product-img {
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 80px;
+    background: var(--dark3);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .product-img::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, rgba(201,168,76,0.05), transparent);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .product-card:hover .product-img::after { opacity: 1; }
+
+  .product-actions {
+    position: absolute;
+    bottom: -50px;
+    left: 0;
+    right: 0;
+    display: flex;
+    gap: 8px;
+    padding: 12px;
+    background: rgba(10,10,10,0.9);
+    transition: bottom 0.3s ease;
+  }
+
+  .product-card:hover .product-actions { bottom: 0; }
+
+  .action-btn {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    font-family: var(--font);
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 2px;
+    transition: all 0.2s;
+  }
+
+  .action-buy {
+    background: var(--gold);
+    color: var(--black);
+  }
+
+  .action-buy:hover { background: var(--gold-light); }
+
+  .action-wish {
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.15) !important;
+    color: var(--white);
+    width: 42px;
+    flex: none;
+    font-size: 16px;
+  }
+
+  .action-wish:hover { border-color: var(--gold) !important; color: var(--gold); }
+
+  .product-info { padding: 18px; }
+
+  .product-brand {
+    font-size: 11px;
+    color: var(--gold);
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+
+  .product-name {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    line-height: 1.4;
+  }
+
+  .product-desc {
+    font-size: 12px;
+    color: var(--gray);
+    margin-bottom: 14px;
+    line-height: 1.6;
+  }
+
+  .product-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .product-price {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--gold);
+  }
+
+  .product-price-old {
+    font-size: 12px;
+    color: var(--gray);
+    text-decoration: line-through;
+    margin-right: 8px;
+  }
+
+  .product-rating {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    color: var(--gray);
+  }
+
+  .stars { color: var(--gold); font-size: 11px; }
+
+  /* WHY US */
+  #about {
+    background: var(--dark);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .about-visual {
+    position: relative;
+  }
+
+  .about-main-box {
+    background: var(--dark3);
+    border: 1px solid rgba(201,168,76,0.2);
+    padding: 48px;
+    border-radius: 4px;
+    position: relative;
+  }
+
+  .about-flag {
+    font-size: 64px;
+    margin-bottom: 20px;
+    display: block;
+  }
+
+  .about-quote {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 20px;
+  }
+
+  .about-quote .g { color: var(--gold); }
+
+  .about-sub {
+    font-size: 14px;
+    color: var(--gray);
+    line-height: 1.8;
+  }
+
+  .about-corner {
+    position: absolute;
+    top: -1px;
+    left: -1px;
+    width: 60px;
+    height: 60px;
+    border-top: 2px solid var(--gold);
+    border-right: 2px solid var(--gold);
+  }
+
+  .about-corner-br {
+    position: absolute;
+    bottom: -1px;
+    right: -1px;
+    width: 60px;
+    height: 60px;
+    border-bottom: 2px solid var(--gold);
+    border-left: 2px solid var(--gold);
+  }
+
+  .features-list {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    margin-top: 48px;
+  }
+
+  .feature-item {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+  }
+
+  .feature-icon {
+    width: 52px;
+    height: 52px;
+    background: rgba(201,168,76,0.1);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+    transition: all 0.3s;
+  }
+
+  .feature-item:hover .feature-icon {
+    background: rgba(201,168,76,0.2);
+    transform: rotate(5deg);
+  }
+
+  .feature-text h4 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .feature-text p {
+    font-size: 13px;
+    color: var(--gray);
+    line-height: 1.7;
+  }
+
+  /* TESTIMONIALS */
+  #testimonials {
+    background: var(--black);
+  }
+
+  .testimonials-header {
+    text-align: center;
+    margin-bottom: 64px;
+  }
+
+  .testimonials-header .section-label {
+    justify-content: center;
+  }
+
+  .testimonials-header .section-label::before { display: none; }
+
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .testimonial-card {
+    background: var(--dark2);
+    border: 1px solid rgba(255,255,255,0.05);
+    padding: 32px;
+    border-radius: 4px;
+    transition: all 0.3s;
+    position: relative;
+  }
+
+  .testimonial-card:hover {
+    border-color: rgba(201,168,76,0.2);
+    transform: translateY(-4px);
+  }
+
+  .testimonial-card.featured {
+    background: linear-gradient(135deg, rgba(201,168,76,0.1), rgba(201,168,76,0.02));
+    border-color: rgba(201,168,76,0.3);
+  }
+
+  .quote-mark {
+    font-size: 64px;
+    color: var(--gold);
+    opacity: 0.3;
+    line-height: 1;
+    margin-bottom: 12px;
+    font-family: Georgia, serif;
+  }
+
+  .testimonial-text {
+    font-size: 14px;
+    color: var(--gray-light);
+    line-height: 1.8;
+    margin-bottom: 24px;
+  }
+
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .author-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--dark3);
+    border: 2px solid rgba(201,168,76,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+  }
+
+  .author-name {
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .author-meta {
+    font-size: 12px;
+    color: var(--gold);
+    margin-top: 2px;
+  }
+
+  /* INSTAGRAM */
+  #instagram {
+    background: var(--dark);
+    text-align: center;
+  }
+
+  .instagram-header { margin-bottom: 48px; }
+
+  .instagram-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 4px;
+    margin-bottom: 48px;
+  }
+
+  .insta-item {
+    aspect-ratio: 1;
+    background: var(--dark3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s;
+  }
+
+  .insta-item::after {
+    content: '📸';
+    position: absolute;
+    inset: 0;
+    background: rgba(201,168,76,0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .insta-item:hover::after { opacity: 1; }
+
+  .instagram-handle {
+    font-size: 22px;
+    font-weight: 800;
+    color: var(--gold);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s;
+  }
+
+  .instagram-handle:hover { color: var(--gold-light); transform: scale(1.02); }
+
+  /* CONTACT */
+  #contact {
+    background: var(--black);
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: start;
+  }
+
+  .contact-info { }
+
+  .contact-items {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .contact-item {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+  }
+
+  .contact-icon {
+    width: 48px;
+    height: 48px;
+    background: rgba(201,168,76,0.1);
+    border: 1px solid rgba(201,168,76,0.2);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+
+  .contact-detail h4 {
+    font-size: 13px;
+    color: var(--gray);
+    margin-bottom: 4px;
+    font-weight: 400;
+  }
+
+  .contact-detail p {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--gold);
+  }
+
+  .contact-form {
+    background: var(--dark2);
+    border: 1px solid rgba(255,255,255,0.05);
+    padding: 40px;
+    border-radius: 4px;
+  }
+
+  .form-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 32px;
+  }
+
+  .form-group {
+    margin-bottom: 20px;
+  }
+
+  .form-label {
+    display: block;
+    font-size: 12px;
+    color: var(--gray);
+    margin-bottom: 8px;
+    font-weight: 500;
+    letter-spacing: 1px;
+  }
+
+  .form-input {
+    width: 100%;
+    background: var(--dark3);
+    border: 1px solid rgba(255,255,255,0.08);
+    color: var(--white);
+    padding: 14px 18px;
+    font-family: var(--font);
+    font-size: 14px;
+    border-radius: 2px;
+    outline: none;
+    transition: all 0.3s;
+    direction: rtl;
+  }
+
+  .form-input:focus {
+    border-color: var(--gold);
+    background: rgba(201,168,76,0.03);
+  }
+
+  .form-input::placeholder { color: rgba(255,255,255,0.2); }
+
+  textarea.form-input {
+    height: 120px;
+    resize: none;
+  }
+
+  .form-submit {
+    width: 100%;
+    background: var(--gold);
+    color: var(--black);
+    padding: 16px;
+    font-family: var(--font);
+    font-size: 15px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    border-radius: 2px;
+    transition: all 0.3s;
+    margin-top: 8px;
+  }
+
+  .form-submit:hover {
+    background: var(--gold-light);
+    transform: translateY(-2px);
+  }
+
+  /* BLOG */
+  #blog { background: var(--dark); }
+
+  .blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-top: 56px;
+  }
+
+  .blog-card {
+    background: var(--dark3);
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 4px;
+    overflow: hidden;
+    transition: all 0.3s;
+    cursor: pointer;
+  }
+
+  .blog-card:hover {
+    border-color: rgba(201,168,76,0.2);
+    transform: translateY(-4px);
+  }
+
+  .blog-img {
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    background: var(--dark2);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .blog-cat {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background: rgba(201,168,76,0.9);
+    color: var(--black);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 2px;
+    letter-spacing: 1px;
+  }
+
+  .blog-content { padding: 24px; }
+
+  .blog-meta {
+    font-size: 11px;
+    color: var(--gray);
+    margin-bottom: 10px;
+    display: flex;
+    gap: 16px;
+  }
+
+  .blog-title {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    line-height: 1.5;
+  }
+
+  .blog-excerpt {
+    font-size: 13px;
+    color: var(--gray);
+    line-height: 1.7;
+    margin-bottom: 20px;
+  }
+
+  .blog-link {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: gap 0.2s;
+  }
+
+  .blog-link:hover { gap: 10px; }
+
+  /* FAQ */
+  #faq { background: var(--black); }
+
+  .faq-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    margin-top: 56px;
+    align-items: start;
+  }
+
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .faq-item {
+    background: var(--dark2);
+    border: 1px solid rgba(255,255,255,0.05);
+    border-radius: 4px;
+    overflow: hidden;
+    transition: border-color 0.3s;
+  }
+
+  .faq-item.open { border-color: rgba(201,168,76,0.3); }
+
+  .faq-q {
+    padding: 20px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s;
+    gap: 16px;
+  }
+
+  .faq-item.open .faq-q { color: var(--gold); }
+
+  .faq-icon {
+    width: 28px;
+    height: 28px;
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    flex-shrink: 0;
+    transition: all 0.3s;
+    color: var(--gold);
+  }
+
+  .faq-item.open .faq-icon {
+    background: var(--gold);
+    color: var(--black);
+    transform: rotate(45deg);
+  }
+
+  .faq-a {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.3s ease;
+    font-size: 13px;
+    color: var(--gray);
+    line-height: 1.8;
+  }
+
+  .faq-item.open .faq-a {
+    max-height: 200px;
+    padding: 0 24px 20px;
+  }
+
+  .faq-visual {
+    background: var(--dark2);
+    border: 1px solid rgba(201,168,76,0.15);
+    padding: 40px;
+    border-radius: 4px;
+    text-align: center;
+    position: sticky;
+    top: 100px;
+  }
+
+  .faq-visual-icon { font-size: 72px; margin-bottom: 20px; }
+  .faq-visual h3 { font-size: 22px; font-weight: 700; margin-bottom: 12px; }
+  .faq-visual p { font-size: 13px; color: var(--gray); line-height: 1.7; margin-bottom: 24px; }
+
+  /* NEWSLETTER */
+  .newsletter-section {
+    background: linear-gradient(135deg, rgba(201,168,76,0.12), rgba(201,168,76,0.03));
+    border-top: 1px solid rgba(201,168,76,0.2);
+    border-bottom: 1px solid rgba(201,168,76,0.2);
+    padding: 80px 60px;
+    text-align: center;
+  }
+
+  .newsletter-title {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 12px;
+  }
+
+  .newsletter-sub {
+    font-size: 15px;
+    color: var(--gray);
+    margin-bottom: 36px;
+  }
+
+  .newsletter-form {
+    display: flex;
+    gap: 0;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .newsletter-input {
+    flex: 1;
+    background: var(--dark2);
+    border: 1px solid rgba(201,168,76,0.3);
+    border-left: none;
+    color: var(--white);
+    padding: 16px 20px;
+    font-family: var(--font);
+    font-size: 14px;
+    outline: none;
+    direction: rtl;
+    border-radius: 2px 0 0 2px;
+  }
+
+  .newsletter-input::placeholder { color: rgba(255,255,255,0.3); }
+
+  .newsletter-btn {
+    background: var(--gold);
+    color: var(--black);
+    border: none;
+    padding: 16px 28px;
+    font-family: var(--font);
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s;
+    border-radius: 0 2px 2px 0;
+    white-space: nowrap;
+  }
+
+  .newsletter-btn:hover { background: var(--gold-light); }
+
+  /* FOOTER */
+  footer {
+    background: var(--dark);
+    padding: 80px 60px 40px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 60px;
+  }
+
+  .footer-brand .logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--gold);
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .footer-brand p {
+    font-size: 13px;
+    color: var(--gray);
+    line-height: 1.8;
+    margin-bottom: 28px;
+  }
+
+  .footer-social {
+    display: flex;
+    gap: 10px;
+  }
+
+  .social-btn {
+    width: 40px;
+    height: 40px;
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-decoration: none;
+    color: var(--white);
+  }
+
+  .social-btn:hover {
+    border-color: var(--gold);
+    background: rgba(201,168,76,0.1);
+    transform: translateY(-2px);
+  }
+
+  .footer-col h4 {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: var(--white);
+  }
+
+  .footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .footer-links a {
+    color: var(--gray);
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .footer-links a:hover { color: var(--gold); }
+  .footer-links a::before { content: '←'; font-size: 10px; opacity: 0.5; }
+
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.05);
+    padding-top: 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .footer-copy {
+    font-size: 12px;
+    color: var(--gray);
+  }
+
+  .footer-copy span { color: var(--gold); }
+
+  .footer-badges {
+    display: flex;
+    gap: 12px;
+  }
+
+  .badge {
+    background: var(--dark3);
+    border: 1px solid rgba(255,255,255,0.05);
+    padding: 6px 14px;
+    font-size: 11px;
+    color: var(--gray);
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  /* CART MODAL */
+  .cart-modal {
+    position: fixed;
+    top: 0;
+    left: -420px;
+    width: 420px;
+    height: 100vh;
+    background: var(--dark2);
+    border-right: 1px solid rgba(201,168,76,0.2);
+    z-index: 2000;
+    transition: left 0.4s cubic-bezier(0.4,0,0.2,1);
+    display: flex;
+    flex-direction: column;
+    box-shadow: 4px 0 40px rgba(0,0,0,0.5);
+  }
+
+  .cart-modal.open { left: 0; }
+
+  .cart-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    z-index: 1999;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s;
+  }
+
+  .cart-overlay.open { opacity: 1; pointer-events: all; }
+
+  .cart-header {
+    padding: 24px 24px 20px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .cart-title { font-size: 18px; font-weight: 700; }
+
+  .cart-close {
+    width: 36px;
+    height: 36px;
+    border: 1px solid rgba(255,255,255,0.1);
+    background: transparent;
+    color: var(--white);
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+  }
+
+  .cart-close:hover { border-color: var(--gold); color: var(--gold); }
+
+  .cart-empty {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--gray);
+    gap: 16px;
+  }
+
+  .cart-empty-icon { font-size: 64px; opacity: 0.3; }
+
+  .cart-footer {
+    padding: 24px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+  }
+
+  .cart-total {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  .cart-total span:last-child { color: var(--gold); }
+
+  /* MOBILE NAV */
+  .mobile-menu {
+    display: none;
+    position: fixed;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: rgba(17,17,17,0.98);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(201,168,76,0.15);
+    padding: 20px;
+    z-index: 999;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .mobile-menu.open { display: flex; }
+
+  .mobile-menu a {
+    color: var(--gray-light);
+    text-decoration: none;
+    padding: 12px 16px;
+    font-size: 15px;
+    border-radius: 4px;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .mobile-menu a:hover {
+    background: rgba(201,168,76,0.1);
+    color: var(--gold);
+  }
+
+  /* BACK TO TOP */
+  .back-top {
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+    width: 48px;
+    height: 48px;
+    background: var(--gold);
+    color: var(--black);
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s;
+    z-index: 500;
+  }
+
+  .back-top.visible {
+    opacity: 1;
+    pointer-events: all;
+  }
+
+  .back-top:hover { background: var(--gold-light); transform: translateY(-2px); }
+
+  /* ANIMATIONS */
+  @keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 20px rgba(201,168,76,0.4); }
+    50% { box-shadow: 0 0 40px rgba(201,168,76,0.8); }
+  }
+
+  .fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.7s ease;
+  }
+
+  .fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 1200px) {
+    .products-grid { grid-template-columns: repeat(3, 1fr); }
+    .cats-grid { grid-template-columns: repeat(3, 1fr); }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+  }
+
+  @media (max-width: 900px) {
+    nav { padding: 16px 24px; }
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    section { padding: 70px 24px; }
+    #home { padding: 100px 24px 60px; }
+    .hero-visual { display: none; }
+    .hero-stats { left: 24px; gap: 24px; }
+    .products-grid { grid-template-columns: repeat(2, 1fr); }
+    .cats-grid { grid-template-columns: repeat(2, 1fr); }
+    .testimonials-grid { grid-template-columns: 1fr; }
+    .about-grid { grid-template-columns: 1fr; gap: 40px; }
+    .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+    .faq-grid { grid-template-columns: 1fr; }
+    .blog-grid { grid-template-columns: 1fr; }
+    .instagram-grid { grid-template-columns: repeat(3, 1fr); }
+    .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+    .footer-bottom { flex-direction: column; gap: 16px; text-align: center; }
+    .newsletter-section { padding: 60px 24px; }
+    .newsletter-form { flex-direction: column; }
+    .newsletter-input { border-left: 1px solid rgba(201,168,76,0.3); border-bottom: none; border-radius: 2px 2px 0 0; }
+    .newsletter-btn { border-radius: 0 0 2px 2px; }
+    .hero-stats { position: relative; left: auto; bottom: auto; margin-top: 40px; justify-content: flex-start; }
+    .cats-header { flex-direction: column; align-items: flex-start; gap: 16px; }
+    .products-header { flex-direction: column; align-items: flex-start; gap: 16px; }
+  }
+
+  @media (max-width: 600px) {
+    .products-grid { grid-template-columns: 1fr; }
+    .cats-grid { grid-template-columns: 1fr 1fr; }
+    .instagram-grid { grid-template-columns: repeat(2, 1fr); }
+    .cart-modal { width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#home" class="nav-logo">ماهناز <span>ایبریا</span></a>
+  <ul class="nav-links">
+    <li><a href="#home">خانه</a></li>
+    <li><a href="#categories">دسته‌بندی</a></li>
+    <li><a href="#products">محصولات</a></li>
+    <li><a href="#about">درباره ما</a></li>
+    <li><a href="#blog">بلاگ</a></li>
+    <li><a href="#contact">تماس</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="nav-cart" onclick="toggleCart()">🛒 سبد خرید <span id="cart-count" style="background:var(--black);color:var(--gold);border-radius:50%;width:20px;height:20px;display:inline-flex;align-items:center;justify-content:center;font-size:11px;margin-right:4px;">0</span></button>
+    <div class="hamburger" onclick="toggleMenu()" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" onclick="toggleMenu()">🏠 خانه</a>
+  <a href="#categories" onclick="toggleMenu()">📦 دسته‌بندی</a>
+  <a href="#products" onclick="toggleMenu()">🛍️ محصولات</a>
+  <a href="#about" onclick="toggleMenu()">✨ درباره ما</a>
+  <a href="#testimonials" onclick="toggleMenu()">💬 نظرات</a>
+  <a href="#blog" onclick="toggleMenu()">📝 بلاگ</a>
+  <a href="#contact" onclick="toggleMenu()">📞 تماس</a>
+</div>
+
+<!-- CART MODAL -->
+<div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+<div class="cart-modal" id="cartModal">
+  <div class="cart-header">
+    <span class="cart-title">🛒 سبد خرید</span>
+    <button class="cart-close" onclick="toggleCart()">✕</button>
+  </div>
+  <div class="cart-empty">
+    <div class="cart-empty-icon">🛍️</div>
+    <p style="font-size:15px;font-weight:600;">سبد خرید خالی است</p>
+    <p style="font-size:13px;">محصولات مورد نظرتان را اضافه کنید</p>
+    <button class="btn-primary" onclick="toggleCart();scrollToProducts()" style="margin-top:8px;font-size:13px;padding:12px 28px;">مشاهده محصولات ←</button>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-total"><span>جمع کل:</span><span>۰ تومان</span></div>
+    <button class="form-submit" style="margin-top:0">تکمیل خرید ←</button>
+  </div>
+</div>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge">🇪🇸 مستقیم از اسپانیا</div>
+    <h1 class="hero-title">
+      محصولات اروپایی<br>
+      <span class="accent">اصل و معتبر</span><br>
+      مستقیم از اسپانیا
+    </h1>
+    <p class="hero-subtitle">
+      ماهناز ایبریا، معتبرترین فروشگاه آنلاین محصولات اروپایی برای مخاطبان فارسی‌زبان.
+      مکمل‌ها، لوازم آرایشی، پوشاک و کفش برند — همه اصل، با ضمانت کامل.
+    </p>
+    <div class="hero-cta">
+      <a href="#products" class="btn-primary">مشاهده محصولات ←</a>
+      <a href="#about" class="btn-secondary">درباره ما</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num">+۵۰۰</span>
+        <div class="stat-label">محصول موجود</div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">+۲۰۰۰</span>
+        <div class="stat-label">مشتری راضی</div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">۱۰۰٪</span>
+        <div class="stat-label">ضمانت اصالت</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-circle"><div class="hero-dot"></div></div>
+    <div class="hero-circle"></div>
+    <div class="hero-circle"></div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-section">
+  <div class="marquee-track">
+    <div class="marquee-item">ارسال سریع</div>
+    <div class="marquee-item">محصولات اصل اروپایی</div>
+    <div class="marquee-item">ضمانت کیفیت</div>
+    <div class="marquee-item">مستقیم از اسپانیا</div>
+    <div class="marquee-item">برندهای معتبر جهانی</div>
+    <div class="marquee-item">پشتیبانی ۲۴ ساعته</div>
+    <div class="marquee-item">ارسال سریع</div>
+    <div class="marquee-item">محصولات اصل اروپایی</div>
+    <div class="marquee-item">ضمانت کیفیت</div>
+    <div class="marquee-item">مستقیم از اسپانیا</div>
+    <div class="marquee-item">برندهای معتبر جهانی</div>
+    <div class="marquee-item">پشتیبانی ۲۴ ساعته</div>
+  </div>
+</div>
+
+<!-- CATEGORIES -->
+<section id="categories">
+  <div class="cats-header fade-in">
+    <div>
+      <div class="section-label">دسته‌بندی‌ها</div>
+      <h2 class="section-title">چی دنبال می‌گردی؟</h2>
+    </div>
+    <a href="#products" class="btn-secondary" style="font-size:13px;padding:12px 24px;">همه محصولات ←</a>
+  </div>
+  <div class="cats-grid fade-in">
+    <div class="cat-card" onclick="filterProducts('supplement')">
+      <div class="cat-bg">💊</div>
+      <div class="cat-overlay">
+        <div class="cat-name">مکمل و ویتامین</div>
+        <div class="cat-count">+۱۴ محصول</div>
+      </div>
+      <div class="cat-arrow">←</div>
+    </div>
+    <div class="cat-card" onclick="filterProducts('cosmetics')">
+      <div class="cat-bg">💄</div>
+      <div class="cat-overlay">
+        <div class="cat-name">آرایشی و بهداشتی</div>
+        <div class="cat-count">+۳۰ محصول</div>
+      </div>
+      <div class="cat-arrow">←</div>
+    </div>
+    <div class="cat-card" onclick="filterProducts('hair')">
+      <div class="cat-bg">💇</div>
+      <div class="cat-overlay">
+        <div class="cat-name">مراقبت از مو</div>
+        <div class="cat-count">+۱۵ محصول</div>
+      </div>
+      <div class="cat-arrow">←</div>
+    </div>
+    <div class="cat-card" onclick="filterProducts('fashion')">
+      <div class="cat-bg">👗</div>
+      <div class="cat-overlay">
+        <div class="cat-name">مد و پوشاک</div>
+        <div class="cat-count">+۵۰ محصول</div>
+      </div>
+      <div class="cat-arrow">←</div>
+    </div>
+    <div class="cat-card" onclick="filterProducts('shoes')">
+      <div class="cat-bg">👟</div>
+      <div class="cat-overlay">
+        <div class="cat-name">کفش و کتانی</div>
+        <div class="cat-count">+۴۰ محصول</div>
+      </div>
+      <div class="cat-arrow">←</div>
+    </div>
+    <div class="cat-card" onclick="filterProducts('body')">
+      <div class="cat-bg">🌸</div>
+      <div class="cat-overlay">
+        <div class="cat-name">Victoria's Secret</div>
+        <div class="cat-count">+۲۰ محصول</div>
+      </div>
+      <div class="cat-arrow">←</div>
+    </div>
+    <div class="cat-card" onclick="filterProducts('perfume')">
+      <div class="cat-bg">🌹</div>
+      <div class="cat-overlay">
+        <div class="cat-name">عطر و ادکلن</div>
+        <div class="cat-count">+۲۵ محصول</div>
+      </div>
+      <div class="cat-arrow">←</div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="products-header fade-in">
+    <div>
+      <div class="section-label">جدیدترین‌ها</div>
+      <h2 class="section-title">محصولات ویژه</h2>
+    </div>
+    <div class="filter-tabs">
+      <button class="filter-tab active" onclick="setFilter(this,'all')">همه</button>
+      <button class="filter-tab" onclick="setFilter(this,'supplement')">مکمل</button>
+      <button class="filter-tab" onclick="setFilter(this,'cosmetics')">آرایشی</button>
+      <button class="filter-tab" onclick="setFilter(this,'shoes')">کفش</button>
+    </div>
+  </div>
+  <div class="products-grid fade-in" id="productsGrid">
+
+    <div class="product-card" data-cat="supplement">
+      <span class="product-badge">اصل</span>
+      <div class="product-img">💊
+        <div class="product-actions">
+          <button class="action-btn action-buy" onclick="addToCart('مولتی‌سنتروم ۵۰+')">افزودن به سبد</button>
+          <button class="action-btn action-wish">♡</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <div class="product-brand">Multicentrum</div>
+        <div class="product-name">مولتی‌سنتروم هومبره ۵۰+</div>
+        <div class="product-desc">فرمول کامل A تا زینک مخصوص مردان</div>
+        <div class="product-footer">
+          <div><span class="product-price">۲۸۵,۰۰۰</span> <small style="color:var(--gray);font-size:11px;">تومان</small></div>
+          <div class="product-rating"><span class="stars">★★★★★</span> <span>۴.۹</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-cat="supplement">
+      <span class="product-badge new">جدید</span>
+      <div class="product-img">🌿
+        <div class="product-actions">
+          <button class="action-btn action-buy" onclick="addToCart('لبرویتال پرو')">افزودن به سبد</button>
+          <button class="action-btn action-wish">♡</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <div class="product-brand">SanaExpert</div>
+        <div class="product-name">LeberVital Pro — سلامت کبد</div>
+        <div class="product-desc">خار مریم + آرتیشو + زردچوبه</div>
+        <div class="product-footer">
+          <div><span class="product-price">۳۱۰,۰۰۰</span> <small style="color:var(--gray);font-size:11px;">تومان</small></div>
+          <div class="product-rating"><span class="stars">★★★★★</span> <span>۵.۰</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-cat="supplement">
+      <span class="product-badge sale">تخفیف</span>
+      <div class="product-img">☀️
+        <div class="product-actions">
+          <button class="action-btn action-buy" onclick="addToCart('ویتامین D3')">افزودن به سبد</button>
+          <button class="action-btn action-wish">♡</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <div class="product-brand">WeightWorld</div>
+        <div class="product-name">ویتامین D3 4000IU</div>
+        <div class="product-desc">۴۰۰ قرص — یک سال کامل مصرف</div>
+        <div class="product-footer">
+          <div><span class="product-price-old">۲۸۰,۰۰۰</span><span class="product-price">۲۴۰,۰۰۰</span></div>
+          <div class="product-rating"><span class="stars">★★★★★</span> <span>۴.۸</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-cat="supplement">
+      <span class="product-badge">اصل</span>
+      <div class="product-img">🌊
+        <div class="product-actions">
+          <button class="action-btn action-buy" onclick="addToCart('امگا HSN')">افزودن به سبد</button>
+          <button class="action-btn action-wish">♡</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <div class="product-brand">HSN</div>
+        <div class="product-name">Omega 3-6-9 — ۱۲۰ سافت‌ژل</div>
+        <div class="product-desc">اسیدهای چرب ضروری — بدون گلوتن</div>
+        <div class="product-footer">
+          <div><span class="product-price">۲۶۵,۰۰۰</span> <small style="color:var(--gray);font-size:11px;">تومان</small></div>
+          <div class="product-rating"><span class="stars">★★★★☆</span> <span>۴.۷</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-cat="cosmetics">
+      <span class="product-badge new">جدید</span>
+      <div class="product-img">💋
+        <div class="product-actions">
+          <button class="action-btn action-buy" onclick="addToCart('کیکو میلانو')">افزودن به سبد</button>
+          <button class="action-btn action-wish">♡</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <div class="product-brand">KIKO Milano</div>
+        <div class="product-name">رژلب مات کیکو — کالکشن جدید</div>
+        <div class="product-desc">رنگ‌های ایتالیایی، ماندگاری بالا</div>
+        <div class="product-footer">
+          <div><span class="product-price">۱۸۵,۰۰۰</span> <small style="color:var(--gray);font-size:11px;">تومان</small></div>
+          <div class="product-rating"><span class="stars">★★★★★</span> <span>۴.۹</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-cat="cosmetics">
+      <span class="product-badge">اصل</span>
+      <div class="product-img">✨
+        <div class="product-actions">
+          <button class="action-btn action-buy" onclick="addToCart('زارا بیوتی')">افزودن به سبد</button>
+          <button class="action-btn action-wish">♡</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <div class="product-brand">Zara Beauty</div>
+        <div class="product-name">ست آرایشی زارا بیوتی</div>
+        <div class="product-desc">کالکشن اختصاصی اسپانیا</div>
+        <div class="product-footer">
+          <div><span class="product-price">۲۲۰,۰۰۰</span> <small style="color:var(--gray);font-size:11px;">تومان</small></div>
+          <div class="product-rating"><span class="stars">★★★★☆</span> <span>۴.۶</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-cat="shoes">
+      <span class="product-badge">اصل</span>
+      <div class="product-img">👟
+        <div class="product-actions">
+          <button class="action-btn action-buy" onclick="addToCart('نایک اصل')">افزودن به سبد</button>
+          <button class="action-btn action-wish">♡</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <div class="product-brand">Nike</div>
+        <div class="product-name">کتانی نایک اصل اسپانیا</div>
+        <div class="product-desc">مستقیم از فروشگاه‌های اسپانیا</div>
+        <div class="product-footer">
+          <div><span class="product-price">۴۸۰,۰۰۰</span> <small style="color:var(--gray);font-size:11px;">تومان</small></div>
+          <div class="product-rating"><span class="stars">★★★★★</span> <span>۵.۰</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-cat="body">
+      <span class="product-badge new">جدید</span>
+      <div class="product-img">🌸
+        <div class="product-actions">
+          <button class="action-btn action-buy" onclick="addToCart('ویکتوریا سکرت')">افزودن به سبد</button>
+          <button class="action-btn action-wish">♡</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <div class="product-brand">Victoria's Secret</div>
+        <div class="product-name">لوسیون بدن ویکتوریا سکرت</div>
+        <div class="product-desc">رایحه‌های انحصاری اروپا</div>
+        <div class="product-footer">
+          <div><span class="product-price">۱۹۵,۰۰۰</span> <small style="color:var(--gray);font-size:11px;">تومان</small></div>
+          <div class="product-rating"><span class="stars">★★★★★</span> <span>۴.۸</span></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-content fade-in">
+      <div class="section-label">چرا ماهناز ایبریا؟</div>
+      <h2 class="section-title">مستقیم از اسپانیا،<br>با ضمانت اصالت</h2>
+      <p class="section-desc">ما تنها فروشگاهی هستیم که محصولات اروپایی را مستقیماً از اسپانیا برای مخاطبان فارسی‌زبان تامین می‌کند.</p>
+      <div class="features-list">
+        <div class="feature-item">
+          <div class="feature-icon">🇪🇸</div>
+          <div class="feature-text">
+            <h4>مستقیم از اسپانیا</h4>
+            <p>تمام محصولات مستقیماً از فروشگاه‌ها و داروخانه‌های معتبر اسپانیا تهیه می‌شوند</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">✅</div>
+          <div class="feature-text">
+            <h4>ضمانت ۱۰۰٪ اصالت</h4>
+            <p>هر محصول با فاکتور رسمی و تضمین کامل اصل بودن ارسال می‌شود</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🚀</div>
+          <div class="feature-text">
+            <h4>ارسال سریع و مطمئن</h4>
+            <p>بسته‌بندی حرفه‌ای و ارسال سریع به سراسر دنیا با بیمه کامل</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">💬</div>
+          <div class="feature-text">
+            <h4>پشتیبانی فارسی‌زبان</h4>
+            <p>تیم پشتیبانی ما ۷ روز هفته آماده پاسخگویی به سوالات شماست</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="about-visual fade-in">
+      <div class="about-main-box">
+        <div class="about-corner"></div>
+        <div class="about-corner-br"></div>
+        <span class="about-flag">🇪🇸</span>
+        <div class="about-quote">وقتی می‌گوییم <span class="g">اصل</span>،<br>واقعاً اصل است.</div>
+        <div class="about-sub">
+          ماهناز ایبریا از سال‌ها پیش با افتخار محصولات برند اروپایی را مستقیماً از اسپانیا برای شما تامین می‌کند. اینستاگرام ما: @mahnaz_iberia.onlineshop
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="testimonials-header fade-in">
+    <div class="section-label">نظرات مشتریان</div>
+    <h2 class="section-title">مشتریان ما چه می‌گویند؟</h2>
+  </div>
+  <div class="testimonials-grid fade-in">
+    <div class="testimonial-card featured">
+      <div class="quote-mark">"</div>
+      <p class="testimonial-text">واقعاً محصولات اصل هستن. مولتی‌سنتروم رو با فاکتور اسپانیایی فرستادن. قیمت هم نسبت به سایت‌های دیگه خیلی بهتره. حتماً دوباره سفارش می‌دم!</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">👩</div>
+        <div>
+          <div class="author-name">سارا محمدی</div>
+          <div class="author-meta">⭐⭐⭐⭐⭐ خریدار ویتامین</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="quote-mark">"</div>
+      <p class="testimonial-text">کفش نایک رو سفارش دادم، کاملاً اورجینال بود. بسته‌بندی عالی و تحویل سریع. خیلی راضیم از این فروشگاه.</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">👨</div>
+        <div>
+          <div class="author-name">علی رضایی</div>
+          <div class="author-meta">⭐⭐⭐⭐⭐ خریدار کفش</div>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="quote-mark">"</div>
+      <p class="testimonial-text">لوسیون ویکتوریا سکرت رو گرفتم. عطرش دقیقاً همون چیزیه که توی اسپانیا دیدم. ممنون از صادق بودنتون!</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">👩</div>
+        <div>
+          <div class="author-name">نیلوفر احمدی</div>
+          <div class="author-meta">⭐⭐⭐⭐⭐ خریدار باڈی لوشن</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section id="blog">
+  <div class="fade-in">
+    <div class="section-label">بلاگ سلامتی</div>
+    <h2 class="section-title">مقالات و راهنماها</h2>
+  </div>
+  <div class="blog-grid fade-in">
+    <div class="blog-card">
+      <div class="blog-img">💊 <div class="blog-cat">مکمل</div></div>
+      <div class="blog-content">
+        <div class="blog-meta"><span>۱۵ خرداد ۱۴۰۳</span><span>۵ دقیقه مطالعه</span></div>
+        <div class="blog-title">کمبود ویتامین D و علائمی که نباید نادیده بگیری</div>
+        <div class="blog-excerpt">خستگی، درد استخوان، خلق‌وخوی بد... اینا می‌تونن نشانه‌های کمبود ویتامین D باشن که خیلی شایعه.</div>
+        <a href="#" class="blog-link">ادامه مطلب ←</a>
+      </div>
+    </div>
+    <div class="blog-card">
+      <div class="blog-img">🌿 <div class="blog-cat">کبد</div></div>
+      <div class="blog-content">
+        <div class="blog-meta"><span>۱۰ خرداد ۱۴۰۳</span><span>۷ دقیقه مطالعه</span></div>
+        <div class="blog-title">خار مریم؛ گیاهی که کبدت را نجات می‌دهد</div>
+        <div class="blog-excerpt">تحقیقات علمی نشان داده خار مریم می‌تواند سلول‌های کبدی را ترمیم و از آنها محافظت کند.</div>
+        <a href="#" class="blog-link">ادامه مطلب ←</a>
+      </div>
+    </div>
+    <div class="blog-card">
+      <div class="blog-img">👟 <div class="blog-cat">برند</div></div>
+      <div class="blog-content">
+        <div class="blog-meta"><span>۵ خرداد ۱۴۰۳</span><span>۴ دقیقه مطالعه</span></div>
+        <div class="blog-title">چطور کفش نایک اصل را از تقلبی تشخیص دهیم؟</div>
+        <div class="blog-excerpt">راهنمای کامل تشخیص کفش‌های نایک اورجینال با بررسی جزئیات کیفی و کدهای اصالت.</div>
+        <a href="#" class="blog-link">ادامه مطلب ←</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section id="instagram" style="background:var(--black)">
+  <div class="instagram-header fade-in">
+    <div class="section-label" style="justify-content:center"><span></span>اینستاگرام</div>
+    <h2 class="section-title">ما را در اینستاگرام دنبال کنید</h2>
+    <p class="section-desc" style="margin:0 auto;text-align:center">جدیدترین محصولات، پیشنهادات ویژه و محتوای آموزشی</p>
+  </div>
+  <div class="instagram-grid fade-in">
+    <div class="insta-item">💊</div>
+    <div class="insta-item">👟</div>
+    <div class="insta-item">💄</div>
+    <div class="insta-item">🌿</div>
+    <div class="insta-item">🌸</div>
+    <div class="insta-item">☀️</div>
+  </div>
+  <a href="https://instagram.com/mahnaz_iberia.onlineshop" class="instagram-handle" target="_blank">
+    📸 @mahnaz_iberia.onlineshop
+  </a>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="background:var(--dark)">
+  <div class="fade-in">
+    <div class="section-label">سوالات متداول</div>
+    <h2 class="section-title">جواب سوالاتت اینجاست</h2>
+  </div>
+  <div class="faq-grid fade-in">
+    <div class="faq-list">
+      <div class="faq-item open">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span>آیا محصولات واقعاً اصل هستند؟</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-a">بله، تمام محصولات مستقیماً از فروشگاه‌ها و داروخانه‌های معتبر اسپانیا خریداری می‌شوند. فاکتور رسمی همراه هر سفارش ارسال می‌شود.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span>زمان ارسال چقدر است؟</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-a">معمولاً بین ۷ تا ۱۴ روز کاری بسته به مقصد. ارسال با پیک بین‌المللی معتبر و با امکان رهگیری.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span>چطور سفارش بدهم؟</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-a">از طریق دایرکت اینستاگرام @mahnaz_iberia.onlineshop یا فرم تماس همین صفحه پیام بفرستید تا راهنماییتان کنیم.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span>آیا امکان مرجوعی وجود دارد؟</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-a">در صورت مغایرت با توضیحات یا هر مشکلی در محصول، با پشتیبانی تماس بگیرید تا بهترین راه‌حل را بررسی کنیم.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span>روش پرداخت چیست؟</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-a">پرداخت از طریق انتقال ارز، کریپتو یا روش‌های توافقی امکان‌پذیر است. جزئیات در DM ارسال می‌شود.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          <span>آیا امکان سفارش عمده وجود دارد؟</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-a">بله، برای سفارشات عمده قیمت‌های ویژه‌ای داریم. از طریق تماس مستقیم اطلاعات بیشتری دریافت کنید.</div>
+      </div>
+    </div>
+    <div class="faq-visual">
+      <div class="faq-visual-icon">🤝</div>
+      <h3>هنوز سوال داری؟</h3>
+      <p>تیم پشتیبانی ما ۷ روز هفته آماده پاسخگویی است. از طریق اینستاگرام یا فرم تماس با ما در ارتباط باشید.</p>
+      <a href="#contact" class="btn-primary" style="font-size:13px;padding:13px 28px;display:inline-flex;">تماس با ما ←</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="background:var(--black)">
+  <div class="contact-grid">
+    <div class="contact-info fade-in">
+      <div class="section-label">تماس با ما</div>
+      <h2 class="section-title">ارتباط با<br>ماهناز ایبریا</h2>
+      <p class="section-desc">برای سفارش، سوال، یا همکاری با ما در تماس باشید. تیم ما با کمال میل پاسخگوست.</p>
+      <div class="contact-items">
+        <div class="contact-item">
+          <div class="contact-icon">📸</div>
+          <div class="contact-detail">
+            <h4>اینستاگرام</h4>
+            <p>@mahnaz_iberia.onlineshop</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div class="contact-detail">
+            <h4>مکان</h4>
+            <p>اسپانیا 🇪🇸</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🕐</div>
+          <div class="contact-detail">
+            <h4>ساعات پاسخگویی</h4>
+            <p>۷ روز هفته — ۹ تا ۲۳</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form fade-in">
+      <div class="form-title">✉️ ارسال پیام</div>
+      <div class="form-group">
+        <label class="form-label">نام و نام‌خانوادگی</label>
+        <input class="form-input" type="text" placeholder="اسم شما">
+      </div>
+      <div class="form-group">
+        <label class="form-label">اینستاگرام یا واتساپ</label>
+        <input class="form-input" type="text" placeholder="@username یا شماره">
+      </div>
+      <div class="form-group">
+        <label class="form-label">موضوع</label>
+        <input class="form-input" type="text" placeholder="سفارش / سوال / همکاری">
+      </div>
+      <div class="form-group">
+        <label class="form-label">پیام</label>
+        <textarea class="form-input" placeholder="پیام خود را بنویسید..."></textarea>
+      </div>
+      <button class="form-submit" onclick="submitForm()">ارسال پیام ←</button>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<div class="newsletter-section fade-in">
+  <div class="section-label" style="justify-content:center;margin-bottom:12px"><span></span>خبرنامه</div>
+  <h2 class="newsletter-title">از تخفیف‌های ویژه باخبر شو 🎁</h2>
+  <p class="newsletter-sub">ایمیل یا اینستاگرامت رو بده تا اول از همه از پیشنهادات ویژه مطلع بشی</p>
+  <div class="newsletter-form">
+    <input class="newsletter-input" type="text" placeholder="ایمیل یا @اینستاگرام">
+    <button class="newsletter-btn" onclick="subscribeNewsletter()">عضویت ←</button>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="logo">ماهناز ایبریا 🇪🇸</span>
+      <p>معتبرترین فروشگاه آنلاین محصولات اروپایی برای مخاطبان فارسی‌زبان. مستقیم از اسپانیا، با ضمانت کامل اصالت.</p>
+      <div class="footer-social">
+        <a href="https://instagram.com/mahnaz_iberia.onlineshop" class="social-btn" target="_blank">📸</a>
+        <a href="#" class="social-btn">💬</a>
+        <a href="#" class="social-btn">📱</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>محصولات</h4>
+      <ul class="footer-links">
+        <li><a href="#">مکمل و ویتامین</a></li>
+        <li><a href="#">لوازم آرایشی</a></li>
+        <li><a href="#">مراقبت از مو</a></li>
+        <li><a href="#">مد و پوشاک</a></li>
+        <li><a href="#">کفش و کتانی</a></li>
+        <li><a href="#">عطر و ادکلن</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>برندها</h4>
+      <ul class="footer-links">
+        <li><a href="#">Multicentrum</a></li>
+        <li><a href="#">KIKO Milano</a></li>
+        <li><a href="#">Kérastase</a></li>
+        <li><a href="#">Nike & Adidas</a></li>
+        <li><a href="#">Victoria's Secret</a></li>
+        <li><a href="#">Zara & Mango</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>راهنما</h4>
+      <ul class="footer-links">
+        <li><a href="#">نحوه سفارش</a></li>
+        <li><a href="#">روش پرداخت</a></li>
+        <li><a href="#">ارسال و تحویل</a></li>
+        <li><a href="#">سوالات متداول</a></li>
+        <li><a href="#">درباره ما</a></li>
+        <li><a href="#contact">تماس با ما</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© ۱۴۰۳ <span>ماهناز ایبریا</span> — تمام حقوق محفوظ است</div>
+    <div class="footer-badges">
+      <div class="badge">🇪🇸 مستقیم از اسپانیا</div>
+      <div class="badge">✅ ضمانت اصالت</div>
+      <div class="badge">🔒 خرید امن</div>
+    </div>
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  // NAV SCROLL
+  window.addEventListener('scroll', () => {
+    const nav = document.getElementById('navbar');
+    if (window.scrollY > 50) {
+      nav.style.padding = '14px 60px';
+      nav.style.borderBottomColor = 'rgba(201,168,76,0.25)';
+    } else {
+      nav.style.padding = '20px 60px';
+      nav.style.borderBottomColor = 'rgba(201,168,76,0.15)';
+    }
+    // Back to top
+    const btn = document.getElementById('backTop');
+    btn.classList.toggle('visible', window.scrollY > 400);
+  });
+
+  // MOBILE MENU
+  function toggleMenu() {
+    const menu = document.getElementById('mobileMenu');
+    menu.classList.toggle('open');
+  }
+
+  // CART
+  let cartOpen = false;
+  let cartCount = 0;
+
+  function toggleCart() {
+    cartOpen = !cartOpen;
+    document.getElementById('cartModal').classList.toggle('open', cartOpen);
+    document.getElementById('cartOverlay').classList.toggle('open', cartOpen);
+    document.body.style.overflow = cartOpen ? 'hidden' : '';
+  }
+
+  function addToCart(name) {
+    cartCount++;
+    document.getElementById('cart-count').textContent = cartCount;
+    // Show mini notification
+    const notif = document.createElement('div');
+    notif.style.cssText = `position:fixed;top:90px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--black);padding:12px 24px;border-radius:4px;font-weight:700;font-size:13px;z-index:3000;animation:fadeInDown 0.3s ease;font-family:var(--font)`;
+    notif.textContent = `✓ ${name} به سبد اضافه شد`;
+    document.body.appendChild(notif);
+    setTimeout(() => notif.remove(), 2500);
+  }
+
+  function scrollToProducts() {
+    document.getElementById('products').scrollIntoView({behavior:'smooth'});
+  }
+
+  // FAQ
+  function toggleFaq(el) {
+    const item = el.parentElement;
+    const allItems = document.querySelectorAll('.faq-item');
+    allItems.forEach(i => {
+      if (i !== item) i.classList.remove('open');
+    });
+    item.classList.toggle('open');
+  }
+
+  // FILTER
+  function setFilter(btn, cat) {
+    document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+    btn.classList.add('active');
+    filterProducts(cat);
+  }
+
+  function filterProducts(cat) {
+    const cards = document.querySelectorAll('.product-card');
+    cards.forEach(card => {
+      if (cat === 'all' || card.dataset.cat === cat) {
+        card.style.display = '';
+        card.style.animation = 'fadeInUp 0.4s ease';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    if (cat !== 'all') {
+      document.getElementById('products').scrollIntoView({behavior:'smooth'});
+    }
+  }
+
+  // FORM
+  function submitForm() {
+    const btn = event.target;
+    btn.textContent = '✓ پیام ارسال شد!';
+    btn.style.background = '#2ECC71';
+    setTimeout(() => {
+      btn.textContent = 'ارسال پیام ←';
+      btn.style.background = '';
+    }, 3000);
+  }
+
+  // NEWSLETTER
+  function subscribeNewsletter() {
+    const input = document.querySelector('.newsletter-input');
+    const btn = document.querySelector('.newsletter-btn');
+    if (input.value) {
+      btn.textContent = '✓ عضو شدی!';
+      btn.style.background = '#2ECC71';
+      input.value = '';
+      setTimeout(() => {
+        btn.textContent = 'عضویت ←';
+        btn.style.background = '';
+      }, 3000);
+    }
+  }
+
+  // SCROLL ANIMATIONS
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  // RESPONSIVE NAV SCROLL FIX
+  window.addEventListener('scroll', () => {
+    const nav = document.getElementById('navbar');
+    const isMobile = window.innerWidth <= 900;
+    if (window.scrollY > 50) {
+      nav.style.padding = isMobile ? '14px 24px' : '14px 60px';
+    } else {
+      nav.style.padding = isMobile ? '16px 24px' : '20px 60px';
+    }
+  });
+</script>
+</body>
+</html>
